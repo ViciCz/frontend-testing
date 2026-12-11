@@ -9,7 +9,7 @@
 可以把下面这段发给 Agent，让它直接执行安装：
 
 ```text
-请从 GitHub 安装 frontend-testing Skill，仓库是 https://github.com/ViciCz/frontend-testing 。安装到当前项目。按你当前所在的工具选择目录：Cursor 放到 .cursor/skills/frontend-testing，Codex 放到 .agents/skills/frontend-testing，Claude Code 放到 .claude/skills/frontend-testing，GitHub Copilot / VS Code 放到 .github/skills/frontend-testing，Gemini CLI 放到 .gemini/skills/frontend-testing。可以使用 npx skills add ViciCz/frontend-testing，也可以 git clone。安装后确认 SKILL.md 直接位于 frontend-testing 文件夹内，并告诉我安装位置。不要改动项目的业务代码。
+请把 https://github.com/ViciCz/frontend-testing 安装为当前项目的 frontend-testing Skill。
 ```
 
 也可以从 GitHub 安装。在要使用这个 Skill 的项目目录中执行：
